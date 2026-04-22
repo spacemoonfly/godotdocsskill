@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot Docs Skill"
+  short_description: "Apply official Godot 4.x development guidance before MCP work"
+  default_prompt: "Use $godotdocsskill to ground this Godot 4.x task in official scene, coding, 3D pipeline, and MCP workflow guidance before implementation."
